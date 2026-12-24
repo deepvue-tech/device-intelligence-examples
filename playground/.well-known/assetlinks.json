@@ -9,5 +9,18 @@
         "02:4F:73:D0:DC:15:D7:D0:2E:8A:7D:D8:82:0F:EA:19:51:1B:A9:37:F2:38:F7:C6:49:DD:2F:00:91:E2:DB:E7"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ai.deepvue.deviceintelligence",
+      "sha256_cert_fingerprints": [
+        "09:99:61:67:5E:EF:93:2F:DE:79:BC:3C:02:BB:F9:1A:A5:CD:61:8C:7B:2A:76:97:53:EA:E0:09:34:F5:97:EA",
+        "3A:7F:2B:25:CC:A5:8C:F5:C3:D9:F8:36:67:E5:D3:0E:55:F6:74:DC:9A:0D:D9:50:24:5A:8C:87:7D:FD:C6:92",
+        "42:96:F0:85:0F:D2:62:4E:B8:44:0E:D7:FD:71:73:D6:37:32:DA:6F:EC:FC:BF:47:4C:55:28:B5:28:51:C0:08",
+        "70:73:88:57:BD:DB:AA:26:B6:70:B8:52:EE:E6:AF:EE:EB:EF:01:39:71:CE:B2:99:A4:4A:54:32:D7:C8:F9:18"
+      ]
+    }
   }
 ]
